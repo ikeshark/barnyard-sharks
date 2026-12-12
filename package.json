@@ -4,7 +4,7 @@
   "private": true,
   "homepage": "https://ikeshark.github.io/barnyard-sharks",
   "dependencies": {
-    "firebase": "^5.9.2",
+    "firebase": "^13.5.0",
     "gh-pages": "^5.0.0",
     "localforage": "^1.7.3",
     "react": "^16.12.0",
